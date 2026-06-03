@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="API Automation Test Suite" parallel="false">
+
+    <!-- ReportPortal Listeners -->
+    <listeners>
+        <!-- Core ReportPortal listener for launch management -->
+        <listener class-name="com.epam.reportportal.testng.ReportPortalTestNGListener"/>
+        <!-- Custom listener for additional logging -->
+        <listener class-name="qa.utils.reportportal.ReportPortalTestListener"/>
+    </listeners>
+
+    <test name="JSON API Tests">
+        <classes>
+            <class name="qa.test.json.JsonTests"/>
+        </classes>
+    </test>
+
+    <test name="Mock Server Tests">
+        <classes>
+            <class name="qa.test.mockserver.MockServerDemoTest"/>
+        </classes>
+    </test>
+</suite>
